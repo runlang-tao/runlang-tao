@@ -4,7 +4,7 @@ Mechanical Engineering student at the University of Toronto, on a gap year worki
 
 - **Portfolio:** [runly-3366.github.io](https://runly-3366.github.io)
 - **LinkedIn:** [linkedin.com/in/runlang-tao](https://www.linkedin.com/in/runlang-tao)
-- **Email:** runlang.tao@mail.utoronto.ca
+- **Email:** runlangryt@gmail.com
 - **Certifications:** CSWP (Certified SOLIDWORKS Professional), CSWA (Certified SOLIDWORKS Associate)
 
 ## What's here
