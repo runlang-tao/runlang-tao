@@ -19,5 +19,3 @@ SolidWorks models from my projects and CAD practice.
 | [Online-SolidWorks-Practice](https://github.com/runlang-tao/Online-SolidWorks-Practice) | Parts from a 100-part online SolidWorks exercise set |
 
 3D models of my main projects (rover gripper, desk lamp, gearbox, camera arm, pneumatic engine) are in the [models folder of my site repo](https://github.com/runlang-tao/runlang-tao.github.io/tree/main/models). Click any STL to rotate it, or rotate them on the [projects page](https://runlang-tao.github.io/projects.html).
-
-I'm looking for an internship between January and early July 2027.
